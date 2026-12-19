@@ -1,4 +1,4 @@
-# Analyst Lab Africa
+
 # AnalystLab Africa
 # Airbnb Market Performance and Listing Insights Dashboard
 
