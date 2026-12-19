@@ -1,9 +1,5 @@
-# 🧸 Maven Fuzzy Factory: E-commerce Sales Performance & Customer Behaviour Analysis
+# Maven Fuzzy Factory: E-commerce Sales Performance & Customer Behaviour Analysis
 
-![SQL](https://img.shields.io/badge/SQL-MySQL-4479A1?logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-Data%20Prep-217346?logo=microsoftexcel&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 **AnalystLab Africa Experience Lab, Week 2, Track 1: Data Analytics**
 
