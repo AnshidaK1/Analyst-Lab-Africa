@@ -19,9 +19,8 @@ An end-to-end analysis of an online plush-toy retailer: data cleaning in MySQL, 
 8. [Power BI Dashboard](#-power-bi-dashboard)
 9. [Key Metrics](#-key-metrics)
 10. [Key Insights & Recommendations](#-key-insights--recommendations)
-11. [How to Reproduce](#-how-to-reproduce)
-12. [Limitations](#-limitations)
-13. [Author](#-author)
+11. [Limitations](#-limitations)
+12. [Author](#-author)
 
 ---
 
