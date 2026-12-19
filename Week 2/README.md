@@ -144,9 +144,7 @@ A three-page interactive dashboard with date slicers on every page and a product
 | **Website Performance** | Sessions, pageviews, orders, conversion and refund rate, sessions by month, source, campaign and ad content |
 | **Refund Analysis** | Refunded orders and items, refund amount and rate, refunds by product and month, filters by source, campaign and content |
 
-![Executive Summary](images/executive_summary.png)
-![Website Performance](images/website_performance.png)
-![Refund Analysis](images/refund_analysis.png)
+
 
 ## 📈 Key Metrics
 
@@ -175,18 +173,7 @@ A three-page interactive dashboard with date slicers on every page and a product
 | 6 | **Customers rarely return.** 31,696 customers for 32,313 orders means only ~2% of orders are repeats. | Launch post-purchase emails, loyalty discounts and gift reminders. |
 | 7 | **Baskets are small.** About 1.24 items per order. | Offer bundles, checkout add-ons and a free-shipping threshold to raise AOV. |
 
-## ▶️ How to Reproduce
 
-1. Clone the repository
-   ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
-   ```
-2. Create a MySQL schema and import the six CSV files from `data/`.
-3. Run `sql/01_data_cleaning.sql` to fix column names and convert dates.
-4. Run `sql/02_business_analysis.sql` to reproduce the ten results.
-5. Open `dashboard/maven_fuzzy_factory.pbix` in Power BI Desktop and refresh the data source if needed.
-
-> Update the file paths in the `LOAD DATA LOCAL INFILE` statements to match your machine.
 
 ## ⚠️ Limitations
 
@@ -198,10 +185,10 @@ A three-page interactive dashboard with date slicers on every page and a product
 
 ## 👤 Author
 
-**[Your Name]**
+**Anshida K**
 Data Analyst | SQL • Power BI • Excel • Python
 
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 🐦 [X / Twitter](https://x.com/your-handle) · 💻 [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](www.linkedin.com/in/anshida-k-b50499416)  · 💻 [GitHub](https://github.com/AnshidaK1)
 
 Built as part of the **AnalystLab Africa Experience Lab** internship programme.
 
